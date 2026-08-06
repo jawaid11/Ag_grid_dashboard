@@ -1,0 +1,65 @@
+:root {
+  --paper: #EEF1F3;
+  --surface: #FFFFFF;
+  --ink: #1B2430;
+  --ink-soft: #5B6572;
+  --line: #D8DEE3;
+  --line-soft: #E6E9EC;
+  --accent: #2F6F5E;
+  --accent-soft: #E4EEEA;
+  --alert: #B3492E;
+  --alert-soft: #F5E6E0;
+
+  --dept-engineering: #2F6F5E;
+  --dept-marketing: #6A4C93;
+  --dept-sales: #C97A3E;
+  --dept-hr: #3C6E96;
+  --dept-finance: #7A6C3F;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+/* ---- AG Grid theme override (ag-theme-alpine base) ---- */
+.ag-theme-alpine.wf-grid {
+  --ag-background-color: var(--surface);
+  --ag-header-background-color: #F7F8F9;
+  --ag-header-foreground-color: var(--ink-soft);
+  --ag-foreground-color: var(--ink);
+  --ag-border-color: var(--line-soft);
+  --ag-row-border-color: var(--line-soft);
+  --ag-row-hover-color: #F5F7F8;
+  --ag-selected-row-background-color: var(--accent-soft);
+  --ag-font-family: var(--font-body);
+  --ag-font-size: 13px;
+  --ag-header-font-weight: 600;
+  --ag-header-height: 44px;
+  --ag-row-height: 46px;
+  --ag-cell-horizontal-padding: 14px;
+  --ag-range-selection-border-color: var(--accent);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.ag-theme-alpine.wf-grid .ag-header {
+  border-bottom: 1px solid var(--line);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  font-size: 11px;
+}
